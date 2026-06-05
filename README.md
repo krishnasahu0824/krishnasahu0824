@@ -32,7 +32,7 @@ My goal is to become an AI/ML Engineer and build innovative projects that solve 
 
 ---
 
-## Goals for 2025
+## Goals for 2026
 
 - Master Python Fundamentals
 - Learn Data Structures & Algorithms
