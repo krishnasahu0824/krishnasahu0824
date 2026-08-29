@@ -1,12 +1,10 @@
 # Hi 👋, I'm Krishna Sahu
 
-🎓 Future B.Tech CSE (AI & ML) Student
+🎓 Btech CSIT student at acropolis insitute of technology indore
 
-📍 Itarsi, Madhya Pradesh, India
+📍 Itarsi <<< Indore
 
-🏙️ Moving to Indore for College
-
-🐍 Currently Learning Python Programming
+🐍 Recently Complete Python Programming
 
 🤖 Passionate About Artificial Intelligence & Machine Learning
 
